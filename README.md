@@ -29,30 +29,6 @@ Tech Stack
 Here is a screenshot of the Scoreboard in action
 ![img_1.png](img_1.png)
 
-How to Run it:
 
--Clone the repository
-
-https://github.com/JosephGrossi/NBA_Scoreboard.git
-   
-Create a virtual environment
-
-"python -m venv .venv"
-
-Activate the virtual enviornment
-
-On Windows use .venv\Scripts\activate
-
-On Mac/Linux use source .venv/bin/activate
-
-Install the dependencies 
-
-pip install -r requirements.txt
-
-Run the app
-
-streamlit run app.py
-
-If fullscreen is desired, press F11 on windows, on MAC press control + command +F
 
 
