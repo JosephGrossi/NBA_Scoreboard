@@ -1,0 +1,23 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+.venv/
+
+.streamlit/
+
+
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
+.ipynb_checkpoints/.
+
+.idea/
+*.iml
+
